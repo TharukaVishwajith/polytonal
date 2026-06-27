@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+
+# Do not commit local secret copies.
+secrets.h
+*.local
